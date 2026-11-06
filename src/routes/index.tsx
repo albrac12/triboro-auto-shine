@@ -169,6 +169,73 @@ function Home() {
         </div>
       </section>
 
+      {/* GUARANTEE */}
+      <section className="container-x py-24">
+        <div
+          className="relative overflow-hidden rounded-3xl border border-border bg-card p-10 md:p-16"
+          style={{ boxShadow: "var(--shadow-card)" }}
+        >
+          <div className="relative z-10 grid items-center gap-10 md:grid-cols-[1.5fr_1fr] md:gap-14">
+            <div>
+              <span className="eyebrow">Our guarantee</span>
+              <h2 className="mt-4 max-w-xl text-3xl md:text-5xl">
+                Every repair, guaranteed in writing.
+              </h2>
+              <p className="mt-5 max-w-xl leading-relaxed text-muted-foreground">
+                When your vehicle leaves our shop, it comes with a written certificate
+                of guarantee. Enter your license plate to pull up your certificate and
+                see exactly what we stand behind.
+              </p>
+              <a
+                href="https://tbwarranty.lovable.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 font-semibold text-primary-foreground transition-colors hover:bg-navy"
+              >
+                <ShieldCheck className="h-4 w-4" /> View your guarantee
+                <ArrowRight className="h-4 w-4" />
+              </a>
+            </div>
+
+            <div
+              className="rounded-2xl p-8 text-primary-foreground"
+              style={{ background: "var(--gradient-navy)" }}
+            >
+              <div className="flex items-center gap-2">
+                <ShieldCheck className="h-5 w-5 text-ice" />
+                <span className="font-display text-lg text-primary-foreground">
+                  Certificate of Guarantee
+                </span>
+              </div>
+              <ol className="mt-6 space-y-4 text-sm text-primary-foreground/75">
+                {[
+                  "Enter your license plate",
+                  "Open your certificate",
+                  "See what your repair is backed by",
+                ].map((step, i) => (
+                  <li key={step} className="flex gap-3">
+                    <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-ice/15 font-display text-xs text-ice">
+                      {i + 1}
+                    </span>
+                    <span className="pt-0.5">{step}</span>
+                  </li>
+                ))}
+              </ol>
+              <p className="mt-6 border-t border-primary-foreground/15 pt-4 text-xs uppercase tracking-widest text-primary-foreground/55">
+                Fair Lawn, NJ · Since 1982
+              </p>
+            </div>
+          </div>
+          <div
+            className="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full"
+            style={{
+              background: "radial-gradient(circle, var(--steel) 0%, transparent 70%)",
+              opacity: 0.18,
+            }}
+          />
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="container-x py-24">
         <div className="relative overflow-hidden rounded-3xl bg-primary p-10 md:p-16 text-primary-foreground" style={{ background: "var(--gradient-navy)" }}>
