@@ -31,6 +31,7 @@ export function Footer() {
             <li><Link to="/services" className="hover:text-primary-foreground">Services</Link></li>
             <li><Link to="/about" className="hover:text-primary-foreground">About</Link></li>
             <li><Link to="/contact" className="hover:text-primary-foreground">Contact</Link></li>
+            <li><Link to="/legal" className="hover:text-primary-foreground">Terms &amp; Privacy</Link></li>
             <li>
               <a
                 href="https://tbwarranty.lovable.app"
