@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://triboro-auto-shine.lovable.app/sitemap.xml
+Sitemap: https://triboroautobody.com/sitemap.xml
