@@ -15,7 +15,7 @@ const paths = {
 };
 const icon = (k) =>
   `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`;
-const logo = `<a class="logo" href="/"><img src="/mark.svg" alt=""><span>TRI-BORO<small>AUTO BODY</small></span></a>`;
+const logo = `<a class="logo" href="/"><img src="/tri-boro.png" width="860" height="390" alt="Tri-Boro Auto Body"></a>`;
 const btn = (url, label, kind = "") =>
   `<a class="btn ${kind}" href="${url}">${label} ${icon("arrow")}</a>`;
 const call = `<a class="btn outline" href="${phone}">${icon("phone")} (201) 791-4118</a>`;
@@ -130,6 +130,7 @@ const business = {
   url: origin,
   image: origin + "/assets/about-shop.jpg",
   sameAs: [instagram],
+  logo: origin + "/tri-boro.png",
   foundingDate: "1982",
   openingHours: "Mo-Fr 07:30-17:00",
   areaServed: ["Fair Lawn", "Bergen County"],
@@ -158,7 +159,7 @@ function page(slug, title, desc, body, photo = "shop", service) {
     "dist/" + (slug || "index") + ".html",
     `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${meta}</title>
 <meta name="description" content="${desc}"><meta name="robots" content="${index ? "index,follow,max-image-preview:large" : "noindex"}">
-<link rel="canonical" href="${url}"><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/site.css">
+<link rel="canonical" href="${url}"><link rel="icon" href="/icon.png"><link rel="apple-touch-icon" href="/icon.png"><link rel="stylesheet" href="/site.css">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Tri-Boro Auto Body"><meta property="og:url" content="${url}">
 <meta name="twitter:card" content="summary_large_image">
 ${Object.entries({ title: meta, description: desc, image })

@@ -5,6 +5,7 @@ const sitemap = read("sitemap.xml"),
   titles = new Set();
 for (const file of readdirSync("dist").filter((f) => f.endsWith(".html"))) {
   const html = read(file);
+  assert.equal(html.match(/src="\/tri-boro.png"/g)?.length, 2);
   const path = file === "index.html" ? "/" : "/" + file.slice(0, -5);
   const url = "https://triboroautobody.com" + path;
   assert.equal(html.match(/<h1>/g)?.length, 1);

@@ -89,29 +89,18 @@ h3 {
   align-items: center;
 }
 header .wrap {
-  height: 86px;
+  height: 96px;
   gap: 32px;
 }
 .logo {
-  font:
-    italic 700 32px/0.9 Barlow,
-    Arial,
-    sans-serif;
-  gap: 9px;
-  text-decoration: none;
-  white-space: nowrap;
-  letter-spacing: -0.5px;
+  width: fit-content;
 }
 .logo img {
-  width: 49px;
+  width: 164px;
+  height: auto;
 }
-.logo small {
-  font:
-    800 11px/1 Manrope,
-    sans-serif;
-  letter-spacing: 3.4px;
-  display: block;
-  margin-top: 6px;
+footer .logo img {
+  width: 200px;
 }
 nav {
   gap: 30px;
@@ -422,7 +411,7 @@ footer .logo {
 }
 @media (max-width: 880px) {
   header .wrap {
-    height: 72px;
+    height: 80px;
     gap: 14px;
   }
   nav {
@@ -473,17 +462,8 @@ footer .logo {
   body {
     padding-bottom: calc(56px + env(safe-area-inset-bottom));
   }
-  .logo {
-    font-size: 24px;
-    gap: 6px;
-  }
-  .logo small {
-    font-size: 9px;
-    letter-spacing: 2.1px;
-    margin-top: 4px;
-  }
   .logo img {
-    width: 34px;
+    width: min(39vw, 136px);
   }
   header .wrap {
     gap: 9px;
