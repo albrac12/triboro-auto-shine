@@ -616,3 +616,84 @@ footer .logo {
 p {
   text-wrap: pretty;
 }
+.reviews {
+  background: var(--white);
+}
+.trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.trio figure {
+  background: white;
+  border-radius: 10px;
+  margin: 0;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+}
+.trio figure span {
+  color: #a45b00;
+  letter-spacing: 3px;
+}
+.trio blockquote {
+  margin: 16px 0 24px;
+  font-size: 20px;
+  line-height: 1.45;
+}
+.trio figcaption {
+  margin-top: auto;
+  font-size: 14px;
+  color: #47566a;
+}
+.post {
+  display: block;
+  text-decoration: none;
+}
+.post img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.post:last-child img {
+  object-fit: contain;
+  background: #05070c;
+}
+.post span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+  font-weight: 800;
+}
+.post:hover span,
+.post svg {
+  color: var(--blue);
+}
+@media (max-width: 850px) {
+  .trio {
+    gap: 14px;
+  }
+  .trio figure {
+    padding: 18px;
+  }
+  .trio blockquote {
+    font-size: 17px;
+  }
+}
+@media (max-width: 720px) {
+  .trio {
+    grid-template-columns: 1fr;
+  }
+  .post {
+    margin-bottom: 16px;
+  }
+  .post img {
+    aspect-ratio: 1.45;
+  }
+  .post:last-child img {
+    aspect-ratio: 1;
+  }
+}

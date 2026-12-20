@@ -67,7 +67,26 @@ const services = [
   ],
 ];
 const cards = `<div class="cards">${services.map(([slug, name, img, desc]) => `<a href="/${slug}"><img src="/assets/${img}.jpg" alt="" loading="lazy"><h3>${name} ${icon("arrow")}</h3><p>${desc}</p></a>`).join("")}</div>`;
-const social = `<section class="social"><div class="wrap split"><img loading="lazy" src="/assets/about-shop.jpg" alt="Brick auto body shop at sunset"><div><b>On Instagram</b><h2>Inside the shop</h2><p>Follow Tri-Boro Auto Body in Fair Lawn for a closer look at our work. Know someone who needs a repair? Send them our shop details.</p><div class="actions"><a class="btn" href="${instagram}">${icon("ig")} @triboroautobodynj</a><button class="share">Share this page</button></div><output aria-live="polite"></output></div></div></section>`;
+const posts = [
+  ["DbD-A-IEaA_", "Paint polishing", "A technician polishes the rear quarter panel of a gray car"],
+  ["DDFz1tzSSXF", "Auto refinishing", "Blue paint applied with a spray gun to a masked car"],
+  [
+    "DfqKTBWG5gY",
+    "Windshield repair",
+    "Tri-Boro windshield repair and replacement announcement, call 201-791-4118",
+  ],
+];
+const social = `<section class="social" id="instagram"><div class="wrap"><b>On Instagram</b><h2>From our feed</h2>
+<div class="trio">${posts.map(([id, name, alt]) => `<a href="${instagram}p/${id}/" class="post"><img loading="lazy" src="/instagram/${id}.jpg" alt="${alt}"><span>${name} ${icon("ig")}</span></a>`).join("")}</div>
+<div class="actions"><a class="btn" href="${instagram}">${icon("ig")} @triboroautobodynj</a><button class="share">Share this page</button></div><output aria-live="polite"></output></div></section>`;
+const quotes = [
+  ["Michael Yoon", "He does great work and you’re in good hands."],
+  ["Hanna Benesch", "I would not hesitate to recommend this body shop."],
+  ["Joe Candela", "Phenomenal establishment, most accommodating staff…"],
+];
+const reviews = `<section class="reviews" id="reviews"><div class="wrap space">
+<div class="heading"><div><b>Google reviews</b><h2>What drivers say</h2></div><a class="more" href="https://www.google.com/maps?cid=${BigInt("0x9365520ee1ea28d3")}">More on Google Maps ${icon("arrow")}</a></div>
+<div class="trio">${quotes.map(([author, quote]) => `<figure><span role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“${quote}”</blockquote><figcaption>${author} · Google</figcaption></figure>`).join("")}</div></div></section>`;
 const guarantee = `<section class="wrap heading"><div><b>Returning customers</b><h2>Need your warranty?</h2><p>Enter your license plate on our separate warranty site to open your certificate.</p></div>${btn(warranty, "Look up warranty ↗", "dark")}</section>`;
 const faq = `<section class="wrap space"><b>Before your visit</b><h2>Common questions</h2>${[
   [
@@ -168,6 +187,7 @@ page(
   ) +
     info +
     `<section class="wrap space"><div class="heading"><div><b>Our services</b><h2>What needs fixing?</h2></div><a class="more" href="/services">All services ${icon("arrow")}</a></div>${cards}</section>` +
+    reviews +
     social +
     faq +
     guarantee,
@@ -212,6 +232,7 @@ page(
     "about-shop",
   ) +
     `<section class="wrap space split"><div><b>How we work</b><h2>Start with a conversation</h2><p>Show us the damage and tell us what happened. We’ll explain the options, from preserving the original paint on a dented door to replacing a damaged panel.</p>${btn("/services", "Explore repairs", "dark")}</div><img src="/assets/service-repair.jpg" alt="Technician preparing a panel by hand"></section>` +
+    reviews +
     social +
     guarantee,
 );
@@ -251,7 +272,7 @@ page(
   "links",
   "Shop Links",
   "Call, get directions or find your warranty certificate.",
-  `<section class="wrap space bio"><b>Fair Lawn, NJ</b><h1>Tri-Boro Auto Body</h1>${estimate + call + btn(map, "Directions") + btn("/services", "Repair services") + btn(warranty, "Warranty lookup") + btn("/work-with-us", "Careers") + btn(instagram, "Instagram")}</section>`,
+  `<section class="wrap space bio"><b>Fair Lawn, NJ</b><h1>Tri-Boro Auto Body</h1>${estimate + call + btn(map, "Directions") + btn("/services", "Repair services") + btn(warranty, "Warranty lookup") + btn("/work-with-us", "Careers") + btn("/#reviews", "Google reviews") + btn(instagram, "Instagram")}</section>`,
 );
 page(
   "legal",
