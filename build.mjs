@@ -82,7 +82,7 @@ const social = `<section class="social" id="instagram"><div class="wrap"><b>On I
 const quotes = [
   ["Michael Yoon", "He does great work and you’re in good hands."],
   ["Hanna Benesch", "I would not hesitate to recommend this body shop."],
-  ["Joe Candela", "Phenomenal establishment, most accommodating staff…"],
+  ["Frank Fiore", "Rob and his staff are top notch. Highly recommended!!!"],
 ];
 const reviews = `<section class="reviews" id="reviews"><div class="wrap space">
 <div class="heading"><div><b>Google reviews</b><h2>What drivers say</h2></div><a class="more" href="https://www.google.com/maps?cid=${BigInt("0x9365520ee1ea28d3")}">More on Google Maps ${icon("arrow")}</a></div>
